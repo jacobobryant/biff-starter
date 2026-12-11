@@ -32,7 +32,7 @@ Use `clj -M:run -h` to see the available commands.
   autogenerate `resources/schema.sql`.
 - `src/com/example.clj`: the entrypoint for your application. Typically you do
   not edit this file.
-- `src/comp/example/app/`: biff.core modules related to the user-visible
+- `src/com/example/app/`: biff.core modules related to the user-visible
   functionality of your app. Mostly Reitit routes (frontend and backend).
 - `src/com/example/model/`: biff.core modules related to the application's data
   model. Mostly biff.graph resolvers.
